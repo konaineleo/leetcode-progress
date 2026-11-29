@@ -6,7 +6,7 @@
 
   <a href="https://leetcode.com/smkyuzarsif/"><img src="https://img.shields.io/badge/LeetCode-smkyuzarsif-c084fc?style=for-the-badge&logo=leetcode&logoColor=0d001a&labelColor=5b21b6" alt="LeetCode"/></a>
   <a href="https://github.com/konaineleo"><img src="https://img.shields.io/badge/GitHub-konaineleo-c084fc?style=for-the-badge&logo=github&logoColor=0d001a&labelColor=5b21b6" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Global_Rank-%23295%2C884-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rank"/>
+  <img src="https://img.shields.io/badge/Global_Rank-%23295%2C993-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rank"/>
 
 </div>
 
@@ -16,9 +16,9 @@
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/Solved-428-c084fc?style=for-the-badge&labelColor=0d001a" alt="Solved"/>
-  <img src="https://img.shields.io/badge/Easy-235-00b8a3?style=for-the-badge&labelColor=0d001a" alt="Easy"/>
-  <img src="https://img.shields.io/badge/Medium-174-ffc01e?style=for-the-badge&labelColor=0d001a" alt="Medium"/>
+  <img src="https://img.shields.io/badge/Solved-430-c084fc?style=for-the-badge&labelColor=0d001a" alt="Solved"/>
+  <img src="https://img.shields.io/badge/Easy-236-00b8a3?style=for-the-badge&labelColor=0d001a" alt="Easy"/>
+  <img src="https://img.shields.io/badge/Medium-175-ffc01e?style=for-the-badge&labelColor=0d001a" alt="Medium"/>
   <img src="https://img.shields.io/badge/Hard-19-ef4743?style=for-the-badge&labelColor=0d001a" alt="Hard"/>
   <img src="https://img.shields.io/badge/Rating-1605.39-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rating"/>
 
@@ -68,22 +68,22 @@
 | Metric | Value | Detail |
 | :--- | :--- | :--- |
 | **LeetCode Profile** | [`@smkyuzarsif`](https://leetcode.com/smkyuzarsif/) | Public Profile |
-| **Global Ranking** | **#295,884** | Across active global participants |
-| **Total Solved** | **428** | Verified AC problems |
+| **Global Ranking** | **#295,993** | Across active global participants |
+| **Total Solved** | **430** | Verified AC problems |
 | **Contest Rating** | **1605.39** | #210,842 ranking (Top 23.89%) |
 | **Contests Attended** | **27** | Live weekly & biweekly contests |
-| **Streak Tracking** | **0 days** (Current) | **144 days** (Longest active) |
+| **Streak Tracking** | **1 days** (Current) | **144 days** (Longest active) |
 | **Earned Badges** | **3** | Special challenge medals |
-| **Last Synced** | `November 28, 2026 at 05:56 UTC` | Automated via GitHub Actions |
+| **Last Synced** | `November 29, 2026 at 05:08 UTC` | Automated via GitHub Actions |
 
 ## 🎯 Difficulty Breakdown
 
 | Difficulty | Solved | Ratio | Visual Badge |
 | :--- | :---: | :---: | :---: |
-| 🟢 **Easy** | **235** | `54.9%` | ![Easy](https://img.shields.io/badge/-Easy-00b8a3?style=flat-square) |
-| 🟡 **Medium** | **174** | `40.7%` | ![Medium](https://img.shields.io/badge/-Medium-ffc01e?style=flat-square) |
+| 🟢 **Easy** | **236** | `54.9%` | ![Easy](https://img.shields.io/badge/-Easy-00b8a3?style=flat-square) |
+| 🟡 **Medium** | **175** | `40.7%` | ![Medium](https://img.shields.io/badge/-Medium-ffc01e?style=flat-square) |
 | 🔴 **Hard** | **19** | `4.4%` | ![Hard](https://img.shields.io/badge/-Hard-ef4743?style=flat-square) |
-| 🏆 **Total** | **428** | `100.0%` | ![Total](https://img.shields.io/badge/-Solved-c084fc?style=flat-square) |
+| 🏆 **Total** | **430** | `100.0%` | ![Total](https://img.shields.io/badge/-Solved-c084fc?style=flat-square) |
 
 ## 🏅 Earned Badges
 
@@ -105,6 +105,7 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 
 | Date | Total Solved | Easy | Medium | Hard | Global Rank | Daily Change |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `2026-11-29` | **430** | 236 | 175 | 19 | #295,993 | `+2` |
 | `2026-11-28` | **428** | 235 | 174 | 19 | #295,884 | `-` |
 | `2026-11-27` | **428** | 235 | 174 | 19 | #295,743 | `-` |
 | `2026-11-26` | **428** | 235 | 174 | 19 | #295,609 | `-` |
@@ -114,7 +115,6 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 | `2026-11-22` | **428** | 235 | 174 | 19 | #297,592 | `+2` |
 | `2026-11-21` | **426** | 234 | 173 | 19 | #297,487 | `-` |
 | `2026-11-20` | **426** | 234 | 173 | 19 | #298,608 | `+1` |
-| `2026-11-19` | **425** | 234 | 172 | 19 | #298,489 | `-` |
 
 ---
 
