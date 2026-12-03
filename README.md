@@ -6,7 +6,7 @@
 
   <a href="https://leetcode.com/smkyuzarsif/"><img src="https://img.shields.io/badge/LeetCode-smkyuzarsif-c084fc?style=for-the-badge&logo=leetcode&logoColor=0d001a&labelColor=5b21b6" alt="LeetCode"/></a>
   <a href="https://github.com/konaineleo"><img src="https://img.shields.io/badge/GitHub-konaineleo-c084fc?style=for-the-badge&logo=github&logoColor=0d001a&labelColor=5b21b6" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Global_Rank-%23293%2C990-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rank"/>
+  <img src="https://img.shields.io/badge/Global_Rank-%23294%2C129-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rank"/>
 
 </div>
 
@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/Easy-235-00b8a3?style=for-the-badge&labelColor=0d001a" alt="Easy"/>
   <img src="https://img.shields.io/badge/Medium-176-ffc01e?style=for-the-badge&labelColor=0d001a" alt="Medium"/>
   <img src="https://img.shields.io/badge/Hard-19-ef4743?style=for-the-badge&labelColor=0d001a" alt="Hard"/>
-  <img src="https://img.shields.io/badge/Rating-1605.39-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rating"/>
+  <img src="https://img.shields.io/badge/Rating-1620.78-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rating"/>
 
   <br/><br/>
 
@@ -68,13 +68,13 @@
 | Metric | Value | Detail |
 | :--- | :--- | :--- |
 | **LeetCode Profile** | [`@smkyuzarsif`](https://leetcode.com/smkyuzarsif/) | Public Profile |
-| **Global Ranking** | **#293,990** | Across active global participants |
+| **Global Ranking** | **#294,129** | Across active global participants |
 | **Total Solved** | **430** | Verified AC problems |
-| **Contest Rating** | **1605.39** | #210,842 ranking (Top 23.89%) |
-| **Contests Attended** | **27** | Live weekly & biweekly contests |
+| **Contest Rating** | **1620.78** | #193,502 ranking (Top 21.93%) |
+| **Contests Attended** | **28** | Live weekly & biweekly contests |
 | **Streak Tracking** | **0 days** (Current) | **144 days** (Longest active) |
 | **Earned Badges** | **3** | Special challenge medals |
-| **Last Synced** | `December 02, 2026 at 19:46 UTC` | Automated via GitHub Actions |
+| **Last Synced** | `December 03, 2026 at 23:20 UTC` | Automated via GitHub Actions |
 
 ## 🎯 Difficulty Breakdown
 
@@ -105,6 +105,7 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 
 | Date | Total Solved | Easy | Medium | Hard | Global Rank | Daily Change |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-03` | **430** | 235 | 176 | 19 | #294,129 | `-` |
 | `2026-12-02` | **430** | 235 | 176 | 19 | #293,990 | `-` |
 | `2026-12-01` | **430** | 236 | 175 | 19 | #293,834 | `-` |
 | `2026-11-30` | **430** | 236 | 175 | 19 | #293,568 | `-` |
@@ -114,7 +115,6 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 | `2026-11-26` | **428** | 235 | 174 | 19 | #295,609 | `-` |
 | `2026-11-25` | **428** | 235 | 174 | 19 | #295,490 | `-` |
 | `2026-11-24` | **428** | 235 | 174 | 19 | #295,350 | `-` |
-| `2026-11-23` | **428** | 235 | 174 | 19 | #295,219 | `-` |
 
 ---
 
