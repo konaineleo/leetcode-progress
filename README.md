@@ -74,7 +74,7 @@
 | **Contests Attended** | **28** | Live weekly & biweekly contests |
 | **Streak Tracking** | **0 days** (Current) | **144 days** (Longest active) |
 | **Earned Badges** | **3** | Special challenge medals |
-| **Last Synced** | `December 04, 2026 at 12:33 UTC` | Automated via GitHub Actions |
+| **Last Synced** | `December 05, 2026 at 05:42 UTC` | Automated via GitHub Actions |
 
 ## 🎯 Difficulty Breakdown
 
@@ -105,6 +105,7 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 
 | Date | Total Solved | Easy | Medium | Hard | Global Rank | Daily Change |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-05` | **430** | 235 | 176 | 19 | #294,273 | `-` |
 | `2026-12-04` | **430** | 235 | 176 | 19 | #294,273 | `-` |
 | `2026-12-03` | **430** | 235 | 176 | 19 | #294,129 | `-` |
 | `2026-12-02` | **430** | 235 | 176 | 19 | #293,990 | `-` |
@@ -114,7 +115,6 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 | `2026-11-28` | **428** | 235 | 174 | 19 | #295,884 | `-` |
 | `2026-11-27` | **428** | 235 | 174 | 19 | #295,743 | `-` |
 | `2026-11-26` | **428** | 235 | 174 | 19 | #295,609 | `-` |
-| `2026-11-25` | **428** | 235 | 174 | 19 | #295,490 | `-` |
 
 ---
 
