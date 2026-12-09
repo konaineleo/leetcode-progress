@@ -539,6 +539,16 @@
       "ranking": 294793,
       "contestRating": 1620.78,
       "deltaSolved": 0
+    },
+    {
+      "date": "2026-12-09",
+      "totalSolved": 430,
+      "easySolved": 235,
+      "mediumSolved": 176,
+      "hardSolved": 19,
+      "ranking": 295005,
+      "contestRating": 1620.78,
+      "deltaSolved": 0
     }
   ],
   "problems": {},
@@ -549,7 +559,7 @@
   "latest": {
     "username": "smkyuzarsif",
     "realName": "SMK",
-    "ranking": 294793,
+    "ranking": 295005,
     "totalSolved": 430,
     "easySolved": 235,
     "mediumSolved": 176,
@@ -770,6 +780,6 @@
       }
     ],
     "recentAcSubmissions": [],
-    "lastUpdated": "2026-12-08T09:29:03.521838+00:00"
+    "lastUpdated": "2026-12-09T09:08:31.771137+00:00"
   }
 }
