@@ -6,7 +6,7 @@
 
   <a href="https://leetcode.com/smkyuzarsif/"><img src="https://img.shields.io/badge/LeetCode-smkyuzarsif-c084fc?style=for-the-badge&logo=leetcode&logoColor=0d001a&labelColor=5b21b6" alt="LeetCode"/></a>
   <a href="https://github.com/konaineleo"><img src="https://img.shields.io/badge/GitHub-konaineleo-c084fc?style=for-the-badge&logo=github&logoColor=0d001a&labelColor=5b21b6" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Global_Rank-%23295%2C520-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rank"/>
+  <img src="https://img.shields.io/badge/Global_Rank-%23295%2C655-a855f7?style=for-the-badge&labelColor=0d001a" alt="Rank"/>
 
 </div>
 
@@ -68,13 +68,13 @@
 | Metric | Value | Detail |
 | :--- | :--- | :--- |
 | **LeetCode Profile** | [`@smkyuzarsif`](https://leetcode.com/smkyuzarsif/) | Public Profile |
-| **Global Ranking** | **#295,520** | Across active global participants |
+| **Global Ranking** | **#295,655** | Across active global participants |
 | **Total Solved** | **430** | Verified AC problems |
 | **Contest Rating** | **1620.78** | #193,866 ranking (Top 21.94%) |
 | **Contests Attended** | **28** | Live weekly & biweekly contests |
 | **Streak Tracking** | **0 days** (Current) | **144 days** (Longest active) |
 | **Earned Badges** | **3** | Special challenge medals |
-| **Last Synced** | `December 11, 2026 at 13:17 UTC` | Automated via GitHub Actions |
+| **Last Synced** | `December 12, 2026 at 13:23 UTC` | Automated via GitHub Actions |
 
 ## 🎯 Difficulty Breakdown
 
@@ -105,6 +105,7 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 
 | Date | Total Solved | Easy | Medium | Hard | Global Rank | Daily Change |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-12` | **430** | 235 | 176 | 19 | #295,655 | `-` |
 | `2026-12-11` | **430** | 235 | 176 | 19 | #295,520 | `-` |
 | `2026-12-10` | **430** | 235 | 176 | 19 | #295,373 | `-` |
 | `2026-12-09` | **430** | 235 | 176 | 19 | #295,005 | `-` |
@@ -114,7 +115,6 @@ Catalog contains **1** documented solution(s) organized in [`solutions/`](soluti
 | `2026-12-05` | **430** | 235 | 176 | 19 | #294,273 | `-` |
 | `2026-12-04` | **430** | 235 | 176 | 19 | #294,273 | `-` |
 | `2026-12-03` | **430** | 235 | 176 | 19 | #294,129 | `-` |
-| `2026-12-02` | **430** | 235 | 176 | 19 | #293,990 | `-` |
 
 ---
 
