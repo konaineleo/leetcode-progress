@@ -1,16 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-10-18",
-      "totalSolved": 391,
-      "easySolved": 212,
-      "mediumSolved": 161,
-      "hardSolved": 18,
-      "ranking": 339939,
-      "contestRating": 1530.99,
-      "deltaSolved": 0
-    },
-    {
       "date": "2026-10-19",
       "totalSolved": 394,
       "easySolved": 214,
@@ -599,6 +589,16 @@
       "ranking": 287715,
       "contestRating": 1620.78,
       "deltaSolved": 0
+    },
+    {
+      "date": "2026-12-17",
+      "totalSolved": 437,
+      "easySolved": 240,
+      "mediumSolved": 178,
+      "hardSolved": 19,
+      "ranking": 287715,
+      "contestRating": 1620.78,
+      "deltaSolved": 0
     }
   ],
   "problems": {},
@@ -832,6 +832,6 @@
       }
     ],
     "recentAcSubmissions": [],
-    "lastUpdated": "2026-12-16T10:50:07.228203+00:00"
+    "lastUpdated": "2026-12-17T04:20:55.706518+00:00"
   }
 }
