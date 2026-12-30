@@ -1,16 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-10-31",
-      "totalSolved": 413,
-      "easySolved": 228,
-      "mediumSolved": 167,
-      "hardSolved": 18,
-      "ranking": 311551,
-      "contestRating": 1580.19,
-      "deltaSolved": 0
-    },
-    {
       "date": "2026-11-01",
       "totalSolved": 413,
       "easySolved": 228,
@@ -599,6 +589,16 @@
       "ranking": 280068,
       "contestRating": 1617.81,
       "deltaSolved": 3
+    },
+    {
+      "date": "2026-12-30",
+      "totalSolved": 456,
+      "easySolved": 251,
+      "mediumSolved": 186,
+      "hardSolved": 19,
+      "ranking": 271210,
+      "contestRating": 1617.81,
+      "deltaSolved": 10
     }
   ],
   "problems": {},
@@ -609,10 +609,10 @@
   "latest": {
     "username": "smkyuzarsif",
     "realName": "SMK",
-    "ranking": 280068,
-    "totalSolved": 446,
-    "easySolved": 247,
-    "mediumSolved": 180,
+    "ranking": 271210,
+    "totalSolved": 456,
+    "easySolved": 251,
+    "mediumSolved": 186,
     "hardSolved": 19,
     "contestRating": 1617.81,
     "contestRanking": 197967,
@@ -811,7 +811,8 @@
       "1797033600": 4,
       "1797120000": 4,
       "1798329600": 8,
-      "1798416000": 16
+      "1798416000": 16,
+      "1798502400": 28
     },
     "badges": [
       {
@@ -834,6 +835,6 @@
       }
     ],
     "recentAcSubmissions": [],
-    "lastUpdated": "2026-12-29T05:39:24.159781+00:00"
+    "lastUpdated": "2026-12-30T04:39:33.680941+00:00"
   }
 }
